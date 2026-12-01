@@ -23,7 +23,8 @@ from aiogram.types import (
 )
 
 # ================= ТВОИ НАСТРОЙКИ =================
-BOT_TOKEN = os.getenv("BOT_TOKEN", "9276836391:AAGGVM6ptIB2iPmhez_VOPO-_XvkI0w2Uy8")
+BOT_TOKEN = os.getenv("BOT_TOKEN", "9291033548:AAHcHKzttdeHN93rjExeVSCnms2b_NhJUEQ")
+BOT_TOKEN = os.getenv("BOT_TOKEN", "9239777493:AAFIlAfjvZJn4G1B-thr6rbt7_D9RbGB7qU")
 ADMIN_ID = int(os.getenv("ADMIN_ID", "123456789"))  # Твой цифровой Telegram ID
 
 OPERATOR_URL = os.getenv("OPERATOR_URL", "https://t.me/og_reviewss")
